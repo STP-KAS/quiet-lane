@@ -115,4 +115,11 @@ The hosted demo at `https://vprogs-tt.izio.fr/api/state` answered on both fetche
 | Hash | `lab_seal` is a lab mix so the tests can check a reveal. A real guest would use the runtime hasher. |
 | Proof | This crate does not prove. On `edb9633a`, `Prove::Deferred` sets the front guard and publishes nothing, because the caller stores the index after `prove_bundle` returns `BundleOutcome::Deferred`. Master has no such outcome: the same call is `WakeError::NoDeferral` and the lane stays put. |
 
-Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
